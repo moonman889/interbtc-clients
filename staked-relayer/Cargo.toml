@@ -14,6 +14,9 @@ substrate-subxt-proc-macro = "0.12.0"
 tokio = { version = "0.2", features = ["full"] }
 warp = "0.2"
 hex = "0.4.2"
+thiserror = "1.0"
+
+runtime = { path = "../runtime" }
 
 sp-keyring = { version = "2.0.0-rc6", package = "sp-keyring" }
 sp-runtime = { version = "2.0.0-rc6", package = "sp-runtime" }
